@@ -1,0 +1,8 @@
+{
+    "name": "gsartorelli/behat-example",
+    "require-dev": {
+        "behat/behat": "^3.23",
+        "friends-of-behat/mink-extension": "^2.7",
+        "behat/mink-selenium2-driver": "^1.7"
+    }
+}
